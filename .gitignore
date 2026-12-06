@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+.react-router/
+.wrangler/
+coverage/
+
+# Secrets: never commit. Production secrets live in `wrangler secret`.
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.*
+!.env.example
+
+# Verification evidence and scratch output
+artifacts/
+*.log
+.DS_Store
